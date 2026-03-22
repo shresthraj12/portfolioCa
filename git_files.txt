@@ -1,5 +1,5 @@
 ﻿build_output.txt
-dist/AmanCv.pdf
+dist/ShresthCv.pdf
 dist/assets/index-BAbfJEDF.js
 dist/assets/index-D1BnbQFt.css
 dist/index.html
@@ -3795,7 +3795,7 @@ node_modules/yallist/package.json
 node_modules/yallist/yallist.js
 package-lock.json
 package.json
-public/AmanCv.pdf
+public/ShresthCv.pdf
 public/profile.jpg
 src/App.jsx
 src/components/AnimatedSection.jsx

@@ -5,46 +5,48 @@ import AnimatedSection from '../components/AnimatedSection'
 
 const projectsData = [
   {
+    id: 4,
+    title: 'Crop Yield Prediction & Analysis System',
+    description: 'Built a complete data-driven crop yield prediction system that analyzes agricultural datasets, identifies key yield factors, and predicts crop output using machine learning techniques. Delivered actionable insights with detailed visualizations such as heatmaps and trend graphs.',
+    tags: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Seaborn'],
+    github: 'https://github.com/shresthraj12/Crop-Yield-python-project',
+    live: '#',
+    category: 'Machine Learning',
+    featured: true,
+    emoji: '🌾',
+  },
+  {
     id: 1,
-    title: 'E-Governance Chatbot',
-    description: 'A MERN stack AI-powered chatbot for government services with NLP, JWT auth, admin dashboard, and conversation persistence.',
-    tags: ['React', 'Node.js', 'MongoDB', 'NLP', 'JWT'],
-    github: 'https://github.com/amanprakash1009/gov-assist-chatbot',
-    live: 'https://chatbot-for-e-governance.vercel.app/',
-    category: 'Full Stack',
+    title: 'Annual Aggregated County Road Mileage',
+    description: 'Built a comprehensive data analysis project on annual aggregated county road mileage, extracting key insights and presenting them through detailed visualizations and reports.',
+    tags: ['PowerBI ', 'Excel', 'SQL', 'Tableau', 'Chart.js'],
+    github: 'https://github.com/shresthraj12/Annual-Aggregated-County-Road-Mileage',
+    category: 'Data Science',
     featured: true,
     emoji: '🏛️',
   },
   {
     id: 2,
-    title: 'Real-Time Stock Tracker',
-    description: 'Production-ready MERN stock portfolio tracker with WebSocket, Redux Toolkit, real-time charts, and user authentication.',
-    tags: ['React', 'Redux', 'Node.js', 'WebSocket', 'Chart.js'],
-    github: 'https://github.com/amanprakash1009/Real-Time-Stock-Portfolio-Tracker',
-    category: 'Full Stack',
+    title: 'Retail Sales Dashboard PowerBI',
+    description: 'Built a comprehensive data analysis project on retail sales, extracting key insights and presenting them through detailed visualizations and reports.',
+    tags: ['PowerBI', 'Excel', 'SQL', 'Tableau', 'Chart.js'],
+    github: 'https://github.com/shresthraj12/Retail-Sales-Dashboard-PowerBI',
+    category: 'Data Analytics',
     featured: true,
     emoji: '📈',
   },
-  {
-    id: 3,
-    title: 'Carbon Footprint Tracker',
-    description: 'A web application that helps users track their carbon footprint and provides suggestions to reduce it.',
-    tags: ['React', 'Node.js', 'MongoDB', 'Algorithms', 'Canvas'],
-    github: 'https://github.com/amanprakash1009/carbonfoot_print',
-    category: 'Frontend',
-    featured: true,
-    emoji: '🎮',
-  },
+
 
 
 ]
 
-const categories = ['All', 'Full Stack', 'Frontend']
+const categories = ['All', 'Data Analytics', 'Data Science', 'Machine Learning']
 
 const tagColors = {
   React: '#61DAFB', 'Node.js': '#339933', MongoDB: '#47A248',
   Python: '#3776AB', 'Next.js': '#ffffff', GraphQL: '#E10098',
   Redux: '#764ABC', TensorFlow: '#FF6F00', Flask: '#ffffff',
+  Pandas: '#150458', NumPy: '#013243', 'Scikit-learn': '#F7931E', Matplotlib: '#11557C', Seaborn: '#4C72B0',
   default: '#6366f1',
 }
 
@@ -165,7 +167,7 @@ export default function Projects() {
 
         {/* GitHub CTA */}
         <AnimatedSection style={{ textAlign: 'center', marginTop: 48 }}>
-          <a href="https://github.com/dashboard" target="_blank" rel="noopener noreferrer" className="btn-outline">
+          <a href="https://github.com/shresthraj12" target="_blank" rel="noopener noreferrer" className="btn-outline">
             <FaGithub /> View All Projects on GitHub
           </a>
         </AnimatedSection>

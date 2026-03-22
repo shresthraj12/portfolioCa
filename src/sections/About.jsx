@@ -10,7 +10,7 @@ const stats = [
   { value: '2+', label: 'Hackathons', icon: <FaBrain /> },
 ]
 
-const interests = ['Competitive Programming', 'Web Development', 'System Design', 'Cloud Computing']
+const interests = ['Competitive Programming', 'Data Analytics', 'System Design', 'Cloud Computing']
 
 export default function About() {
   return (
@@ -22,10 +22,7 @@ export default function About() {
           </div>
           <h2 className="section-title">Who Am I?</h2>
           <p className="section-subtitle">
-            I am a passionate and ambitious B.Tech 3rd-year student with a strong foundation in programming and web development.
-            My journey in the tech world has equipped me with valuable skills in Python, Java, C, C++, MySQL, HTML, TailwindCSS, JavaScript, PHP, React and Node.js.
-            I am enthusiastic about leveraging technology to solve real-world problems and excited to explore opportunities to collaborate, learn, and contribute to innovative projects.
-          </p>
+            Motivated Computer Science undergraduate seeking an opportunity in software development or data analysis where I can leverage my programming skills in Python, C++, and data analytics tools to solve real-world problems and grow as a technology professional.</p>
         </AnimatedSection>
 
         <div
@@ -62,6 +59,9 @@ export default function About() {
                     width: '100%',
                     height: '100%',
                     objectFit: 'cover',
+                    position: 'absolute',
+                    top: 0,
+                    left: 0,
                     borderRadius: '30%'
                   }}
                 />
@@ -110,8 +110,8 @@ export default function About() {
             </h3>
 
             <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 20, fontSize: '0.97rem' }}>
-              I'm <strong style={{ color: '#6366f1' }}>Aman</strong>, a Computer Science student with a deep passion for solving real-world problems through technology.
-              I specialize in full-stack web development, competitive programming, and machine learning.
+              I'm <strong style={{ color: '#6366f1' }}>Shresth Raj</strong>, a Computer Science student with a deep passion for solving real-world problems through technology.
+              I specialize in Data analytics, competitive programming, and machine learning.
             </p>
 
             <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 20, fontSize: '0.97rem' }}>

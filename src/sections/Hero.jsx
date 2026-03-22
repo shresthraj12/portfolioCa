@@ -81,7 +81,7 @@ export default function Hero() {
           animation: 'gradientShift 3s linear infinite',
           filter: 'drop-shadow(0 0 12px rgba(139, 92, 246, 0.6))',
         }}>
-          AMAN PRAKASH
+          SHRESTH RAJ
         </span>
       </h1>
 
@@ -135,7 +135,7 @@ export default function Hero() {
         </Link>
 
         {/* ONLY THIS PATH FIXED */}
-        <a href="AmanCv.pdf" download className="btn-outline">
+        <a href="ShresthCv.pdf" download className="btn-outline">
           <FaDownload style={{ fontSize: '0.85rem' }} /> Download Resume
         </a>
 
@@ -148,8 +148,8 @@ export default function Hero() {
         style={{ display: 'flex', gap: 16 }}
       >
         {[
-          { Icon: FaGithub, href: 'https://github.com/amanprakash1009', color: '#f1f5f9' },
-          { Icon: FaLinkedin, href: 'https://www.linkedin.com/in/amanprakash1009/', color: '#0ea5e9' },
+          { Icon: FaGithub, href: 'https://github.com/shresthraj12', color: '#f1f5f9' },
+          { Icon: FaLinkedin, href: 'https://www.linkedin.com/in/shresth-raj26/', color: '#0ea5e9' },
         ].map(({ Icon, href, color }) => (
           <a
             key={href}

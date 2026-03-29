@@ -17,7 +17,7 @@ const projectsData = [
   },
   {
     id: 1,
-    title: 'Expense Tracke',
+    title: 'Expense Tracker',
     description: 'Worked on an Expense Tracker project where I created a simple application using Python to manage daily expenses. I added features to add, view, update, and delete expense records, making it easy to track spending. I used JSON/file storage to save the data. I also used Git and GitHub to manage the project and track changes. In this project, I applied basic DevOps concepts by using a CI/CD pipeline to automatically check whether the code is working correctly or not whenever changes are made. This helped me understand how real-world development and deployment processes work together.',
     tags: ['Python', 'Git', 'GitHub', 'CI/CD', 'DevOps'],
     github: 'https://github.com/shresthraj12/expense-tracker',

@@ -4,7 +4,7 @@ import { gsap } from 'gsap'
 import { FaGithub, FaLinkedin, FaDownload, FaCode } from 'react-icons/fa'
 import { Link } from 'react-scroll'
 
-const roles = ['Full Stack Developer', 'Competitive Programmer', 'Open Source Enthusiast', 'ML Explorer']
+const roles = ['Aspiring Data Scientist', 'Competitive Programmer', 'Open Source Enthusiast', 'ML Explorer']
 
 export default function Hero() {
   const headingRef = useRef(null)

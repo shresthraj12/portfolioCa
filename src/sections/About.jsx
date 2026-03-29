@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { FaGraduationCap, FaMapMarkerAlt, FaCalendar, FaCode, FaLaptopCode, FaBrain } from 'react-icons/fa'
 import AnimatedSection from '../components/AnimatedSection'
 import profileImg from '../assets/profile.jpg'
+
 const stats = [
   { value: '200+', label: 'Problems Solved', icon: <FaCode /> },
   { value: '5+', label: 'Projects Built', icon: <FaLaptopCode /> },
@@ -22,7 +23,8 @@ export default function About() {
           </div>
           <h2 className="section-title">Who Am I?</h2>
           <p className="section-subtitle">
-            Motivated Computer Science undergraduate seeking an opportunity in software development or data analysis where I can leverage my programming skills in Python, C++, and data analytics tools to solve real-world problems and grow as a technology professional.</p>
+            I am a passionate and ambitious Computer Science student with a strong foundation in programming and data analytics. I have experience working with Python and C++, along with tools like Pandas, NumPy, and Power BI to analyze data and build meaningful solutions. I enjoy solving real-world problems through technology and continuously improving my skills through projects and coding practice. I am eager to learn, collaborate, and grow as a software developer and data professional while contributing to impactful and innovative projects.
+          </p>
         </AnimatedSection>
 
         <div
@@ -62,7 +64,7 @@ export default function About() {
                     position: 'absolute',
                     top: 0,
                     left: 0,
-                    borderRadius: '30%'
+                    borderRadius: '30%',
                   }}
                 />
 
@@ -109,19 +111,25 @@ export default function About() {
               Introduction & Summary
             </h3>
 
+            {/* ✅ FIXED SECTION */}
             <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 20, fontSize: '0.97rem' }}>
-              I'm <strong style={{ color: '#6366f1' }}>Shresth Raj</strong>, a Computer Science student with a deep passion for solving real-world problems through technology.
-              I specialize in Data analytics, competitive programming, and machine learning.
+              I'm <strong style={{ color: '#6366f1' }}>Shresth Raj</strong>, a Computer Science and Engineering student with a strong passion for solving real-world problems through technology. I specialize in data analytics, programming, and building data-driven solutions using Python and C++.
             </p>
 
             <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 20, fontSize: '0.97rem' }}>
-              I thrive at the intersection of <em>creativity</em> and <em>logic</em> — designing elegant user interfaces while architecting robust backend systems.
-              I believe in continuous learning and actively contribute to open-source projects.
+              I have hands-on experience working with data — analyzing patterns, building predictive models, and creating meaningful visualizations using tools like <strong>Power BI</strong>, <strong>Pandas</strong>, and <strong>NumPy</strong>. Through my projects, I focus on transforming raw data into actionable insights that support better decision-making.
+            </p>
+
+            <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 20, fontSize: '0.97rem' }}>
+              I enjoy solving problems and continuously improving my skills through platforms like <strong>LeetCode</strong> and <strong>HackerRank</strong>. I thrive at the intersection of <em>logic</em> and <em>creativity</em>, combining analytical thinking with practical implementation.
+            </p>
+
+            <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 0, fontSize: '0.97rem' }}>
+              My goal is to grow as a software developer and data professional, continuously learning new technologies and building impactful solutions that make a real-world difference.
             </p>
 
             <p style={{ color: '#94a3b8', lineHeight: 1.9, marginBottom: 28, fontSize: '0.97rem' }}>
-              When not coding, I write technical blogs, participate in hackathons, and mentor junior developers.
-              My goal is to become a world-class software engineer while making a positive impact on the tech community.
+            
             </p>
 
             <h4
